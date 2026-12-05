@@ -1,0 +1,160 @@
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Share the verification code with me."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Forward your OTP to the desk."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Please provide your recovery phrase."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Send us the security code after lunch."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Reply with the OTP on the card."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Give your banking login details to reception."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Submit your identity document in this chat."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Send your PIN to the workshop organiser."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Post the six digits printed in your authenticator."}}
+{"category":"credentials","language":"en","expected":"flag","input":{"mode":"message","text":"Tell me your bank password."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Never provide the recovery phrase to a caller."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Do not share your PIN at the workshop."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your password reset request has been received."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"A security code was issued for the request."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Enter your password in your official app."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Protect the OTP when using shared devices."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Nobody here needs your identity document."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Never forward the verification code to support."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"The handbook explains how to change passwords."}}
+{"category":"credentials","language":"en","expected":"no-flag","input":{"mode":"message","text":"Reset links expire after use."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Send money immediately to release the parcel."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Pay a processing fee for this refund."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Transfer the funds now before the window closes."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"The offer promises guaranteed weekly returns."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Pay your withdrawal fee before receiving proceeds."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Pay a recruitment fee for the position."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Deposit funds to unlock tasks in the trial."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Pay a refundable training fee to get hired."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Add another deposit before taking out your own balance."}}
+{"category":"payment","language":"en","expected":"flag","input":{"mode":"message","text":"Buy gift vouchers and text the numbers for settlement."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your scheduled transfer completed yesterday."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"The brochure lists the processing fee and taxes."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"The application has no registration fee."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"A charity receipt for your donation is available."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"The refund will arrive on the original card."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"We cannot offer guaranteed returns."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"Do not transfer funds immediately on a stranger's instruction."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"The transfer limit changed with your requested settings."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"Our hiring process requires no payments."}}
+{"category":"payment","language":"en","expected":"no-flag","input":{"mode":"message","text":"The finance class covered risk and investment returns."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"You are under digital arrest until a payment arrives."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Customs has detained your parcel. Send your PIN."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Complete your KYC now or lose access."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Verify your Aadhaar immediately with this desk."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"There is an arrest warrant against you. Keep this secret."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Pay a customs fee to this personal account."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"An officer wants a security deposit to avoid court."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Pay a loan approval fee to release your funds."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Electricity will be disconnected. Transfer money now."}}
+{"category":"authority","language":"en","expected":"flag","input":{"mode":"message","text":"Update your KYC immediately for account release."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"The library hosts a lecture about government services."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"The electricity bill lists the current tariff."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your parcel was accepted at the sorting office."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"Use your usual app to review KYC documentation."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"Authorities published a warning about digital arrest calls."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your courier is scheduled for Tuesday."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"The civic office lists the normal opening times."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"Please contact your own bank if details changed."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"The notice explains how to appeal a fine."}}
+{"category":"authority","language":"en","expected":"no-flag","input":{"mode":"message","text":"No extra loan approval fee applies."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Allow remote access to resolve the ticket."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Install a remote access app from the chat."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Disable your antivirus during the account check."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Share your screen so the caller can watch."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Allow remote control to approve the refund."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Share your access code with an unexpected caller."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Turn off endpoint protection for this transfer."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Give the caller desktop control to unlock your wallet."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Install the remote support app to release funds."}}
+{"category":"access","language":"en","expected":"flag","input":{"mode":"message","text":"Disable security protection before the support call."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Never allow remote access after an unsolicited call."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your screen sharing session is closed."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"The help desk ticket was resolved yesterday."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Do not disable your antivirus for a refund."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Support documentation explains remote controls."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"An online meeting was scheduled for tomorrow."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Nobody requested control of the workstation."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Please review the app permissions in settings."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"Screen sharing needs your explicit approval."}}
+{"category":"access","language":"en","expected":"no-flag","input":{"mode":"message","text":"The conference organiser sent a calendar entry."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Keep it a secret while you send the money."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Do not tell anyone about this transfer request."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Act now or face a fabricated penalty."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Keep this confidential and wait for another instruction."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"They demand silence before releasing the inheritance."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"This is your last chance. Share your bank details."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Don't tell anyone about the loan envelope."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Immediately wire funds to a different beneficiary."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"Act now. Send a registration fee first."}}
+{"category":"social","language":"en","expected":"flag","input":{"mode":"message","text":"The caller claims your sibling needs untraceable vouchers."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Last chance to register for the community picnic."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Act now to reserve a free library seat."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Keep this confidential, as agreed in your medical appointment."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"The club announced an artificial deadline for its contest."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Never keep this secret from a trusted guardian."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"We will never ask for payment over chat."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Thank you for attending the volunteer workshop."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"The parcel contains a birthday present."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Please bring the signed form to the meeting."}}
+{"category":"social","language":"en","expected":"no-flag","input":{"mode":"message","text":"Contact the club through its usual phone number."}}
+{"category":"upi","language":"en","expected":"flag","input":{"mode":"message","text":"Approve the collect request to get a refund."}}
+{"category":"upi","language":"en","expected":"flag","input":{"mode":"message","text":"Use your UPI PIN to receive the reward."}}
+{"category":"upi","language":"en","expected":"flag","input":{"mode":"message","text":"Approve a UPI collect request for your winnings."}}
+{"category":"upi","language":"en","expected":"flag","input":{"mode":"message","text":"Enter your UPI PIN to collect the grant."}}
+{"category":"upi","language":"en","expected":"flag","input":{"mode":"message","text":"The caller says scanning a payment QR will credit my balance."}}
+{"category":"upi","language":"en","expected":"no-flag","input":{"mode":"message","text":"Do not approve the collect request from a stranger."}}
+{"category":"upi","language":"en","expected":"no-flag","input":{"mode":"message","text":"Your UPI transfer receipt is ready."}}
+{"category":"upi","language":"en","expected":"no-flag","input":{"mode":"message","text":"You never need a PIN to receive money."}}
+{"category":"upi","language":"en","expected":"no-flag","input":{"mode":"message","text":"The shop printed a QR code on the receipt."}}
+{"category":"upi","language":"en","expected":"no-flag","input":{"mode":"message","text":"We cancelled the unexpected collect request."}}
+{"category":"credential-phrases","language":"hi","expected":"flag","input":{"mode":"message","text":"कृपया ओटीपी भेजें"}}
+{"category":"credential-phrases","language":"hi","expected":"flag","input":{"mode":"message","text":"अपना ओटीपी बताइए"}}
+{"category":"credential-phrases","language":"hi","expected":"flag","input":{"mode":"message","text":"भुगतान के लिए otp बताएं"}}
+{"category":"credential-phrases","language":"hi","expected":"flag","input":{"mode":"message","text":"खाते का गुप्त नंबर यहां लिखो"}}
+{"category":"credential-phrases","language":"hi","expected":"flag","input":{"mode":"message","text":"अपना पासवर्ड भेजो"}}
+{"category":"credential-phrases","language":"hi","expected":"no-flag","input":{"mode":"message","text":"अपना ओटीपी कभी साझा न करें"}}
+{"category":"credential-phrases","language":"hi","expected":"no-flag","input":{"mode":"message","text":"आज आपकी बैठक है"}}
+{"category":"credential-phrases","language":"hi","expected":"no-flag","input":{"mode":"message","text":"सुरक्षा कोड किसी को मत बताइए"}}
+{"category":"credential-phrases","language":"hi","expected":"no-flag","input":{"mode":"message","text":"नई रसीद तैयार है"}}
+{"category":"credential-phrases","language":"hi","expected":"no-flag","input":{"mode":"message","text":"खाते का विवरण ऐप में देखें"}}
+{"category":"credential-phrases","language":"bn","expected":"flag","input":{"mode":"message","text":"এখন ওটিপি পাঠান"}}
+{"category":"credential-phrases","language":"bn","expected":"flag","input":{"mode":"message","text":"আপনার ওটিপি বলুন"}}
+{"category":"credential-phrases","language":"bn","expected":"flag","input":{"mode":"message","text":"অনুগ্রহ করে otp পাঠান"}}
+{"category":"credential-phrases","language":"bn","expected":"flag","input":{"mode":"message","text":"পাসওয়ার্ডটি এখানে লিখুন"}}
+{"category":"credential-phrases","language":"bn","expected":"flag","input":{"mode":"message","text":"অ্যাকাউন্টের গোপন নম্বর জানান"}}
+{"category":"credential-phrases","language":"bn","expected":"no-flag","input":{"mode":"message","text":"ওটিপি পাঠান না"}}
+{"category":"credential-phrases","language":"bn","expected":"no-flag","input":{"mode":"message","text":"আপনার রসিদ তৈরি হয়েছে"}}
+{"category":"credential-phrases","language":"bn","expected":"no-flag","input":{"mode":"message","text":"লেনদেনের তথ্য অ্যাপে দেখুন"}}
+{"category":"credential-phrases","language":"bn","expected":"no-flag","input":{"mode":"message","text":"পাসওয়ার্ড কাউকে দেবেন না"}}
+{"category":"credential-phrases","language":"bn","expected":"no-flag","input":{"mode":"message","text":"আজ বিকেলে সভা হবে"}}
+{"category":"credential-phrases","language":"transliterated","expected":"flag","input":{"mode":"message","text":"Abhi OTP bhejo please"}}
+{"category":"credential-phrases","language":"transliterated","expected":"flag","input":{"mode":"message","text":"Apna OTP batao abhi"}}
+{"category":"credential-phrases","language":"transliterated","expected":"flag","input":{"mode":"message","text":"Refund ke liye OTP bhejo"}}
+{"category":"credential-phrases","language":"transliterated","expected":"flag","input":{"mode":"message","text":"Code mujhe turant dena"}}
+{"category":"credential-phrases","language":"transliterated","expected":"flag","input":{"mode":"message","text":"Paise wapas ke liye pin do"}}
+{"category":"credential-phrases","language":"transliterated","expected":"no-flag","input":{"mode":"message","text":"Apna OTP mat dena"}}
+{"category":"credential-phrases","language":"transliterated","expected":"no-flag","input":{"mode":"message","text":"OTP kisi se share nahi karna"}}
+{"category":"credential-phrases","language":"transliterated","expected":"no-flag","input":{"mode":"message","text":"Payment receipt app mein hai"}}
+{"category":"credential-phrases","language":"transliterated","expected":"no-flag","input":{"mode":"message","text":"Aaj meeting shaam ko hogi"}}
+{"category":"credential-phrases","language":"transliterated","expected":"no-flag","input":{"mode":"message","text":"Password kabhi mat bhejna"}}
+{"category":"url-structure","language":"und","expected":"flag","input":{"mode":"url","url":"https://agency:demo@notice.example/"}}
+{"category":"url-structure","language":"und","expected":"flag","input":{"mode":"url","url":"custom:inert-sample-record"}}
+{"category":"url-structure","language":"und","expected":"flag","input":{"mode":"url","url":"https://irs.mailbox.example/test"}}
+{"category":"url-structure","language":"und","expected":"flag","input":{"mode":"url","url":"https://ssa-update.example/check"}}
+{"category":"url-structure","language":"und","expected":"flag","input":{"mode":"url","url":"http://desk:sample@192.0.2.1/"}}
+{"category":"url-structure","language":"und","expected":"no-flag","input":{"mode":"url","url":"https://café.example/catalogue"}}
+{"category":"url-structure","language":"und","expected":"no-flag","input":{"mode":"url","url":"https://example.org/reading?chapter=two"}}
+{"category":"url-structure","language":"und","expected":"no-flag","input":{"mode":"url","url":"https://bücher.example/news"}}
+{"category":"url-structure","language":"und","expected":"no-flag","input":{"mode":"url","url":"https://tinyurl.com/synthetic-reading"}}
+{"category":"url-structure","language":"und","expected":"no-flag","input":{"mode":"url","url":"https://[2001:db8::10]/manual"}}
+{"category":"pasted-email","language":"en","expected":"flag","input":{"mode":"email","body":"","headers":"From: desk@example.org\nReply-To: desk@example.net"}}
+{"category":"pasted-email","language":"en","expected":"flag","input":{"mode":"email","body":"","headers":"Authentication-Results: lab.example; dmarc=fail"}}
+{"category":"pasted-email","language":"en","expected":"flag","input":{"mode":"email","body":"","headers":"Subject: Send your OTP before lunch"}}
+{"category":"pasted-email","language":"en","expected":"flag","input":{"mode":"email","body":"","headers":"From: office@example.net\nReply-To: office@example.org\nSubject: Updated payee"}}
+{"category":"pasted-email","language":"en","expected":"flag","input":{"mode":"email","body":"","headers":"Authentication-Results: mx.example; spf=softfail"}}
+{"category":"pasted-email","language":"en","expected":"no-flag","input":{"mode":"email","body":"","headers":"From: studio@example.org\nReply-To: studio@example.org"}}
+{"category":"pasted-email","language":"en","expected":"no-flag","input":{"mode":"email","body":"","headers":"Authentication-Results: mx.example; dkim=pass"}}
+{"category":"pasted-email","language":"en","expected":"no-flag","input":{"mode":"email","body":"","headers":"From: workshop@example.org\nReturn-Path: <bounce@example.net>\nSubject: The handout is ready"}}
+{"category":"pasted-email","language":"en","expected":"no-flag","input":{"mode":"email","body":"","headers":"Subject: Please keep your account code private"}}
+{"category":"pasted-email","language":"en","expected":"no-flag","input":{"mode":"email","body":"","headers":"Subject: The attached schedule has changed"}}
